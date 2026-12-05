@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Cozy Cats Radio</title>
+    <link>https://www.cozycatsradio.com</link>
+    <language>en-us</language>
+    <copyright>Copyright 2025</copyright>
+    <atom:link href="https://cozycatsradio.com/podcast.rss" rel="self" type="application/rss+xml"/>
+
+    <description>A cozy podcast about animal adventures.</description>
+
+    <!-- iTunes specific tags -->
+    <itunes:author>Nora Kinzel</itunes:author>
+    <itunes:summary>A cozy podcast about animal adventures.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>Nora Kinzel</itunes:name>
+      <itunes:email>hello@cozycatsradio.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://cozycatsradio.com/cozy-cats-cover.png"/>
+    <itunes:category text="Leisure">
+      <itunes:category text="Hobbies"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+
+    <!-- Example Episode -->
+    <item>
+      <title>Episode 1: Sally the Dinosaur</title>
+      <description>We follow along as Sally the dinosaur grows up and learns to start living her own life.</description>
+      <link>https://cozycatsradio.com</link>
+      <guid isPermaLink="false">cozy-cats-episode-1</guid>
+      <pubDate>Thu, 27 Nov 2025 00:00:00 GMT</pubDate>
+      <enclosure url="https://cozycatsradio.com/audio/cozy-cats-radio-ep1.mp3" length="6898388" type="audio/mpeg"/>
+      <itunes:duration>6:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>1</itunes:episode>
+      <itunes:season>1</itunes:season>
+    </item>
+
+    <item>
+      <title>Episode 2: Bird and Badger, Part 1 </title>
+      <description>We meet our friend Badger for the first time.</description>
+      <link>https://cozycatsradio.com</link>
+      <guid isPermaLink="false">cozy-cats-episode-2</guid>
+      <pubDate>Mon, 07 Dec 2025 00:00:00 GMT</pubDate>
+      <enclosure url="http://cozycatsradio.com/audio/cozy-cats-radio-ep2.mp3" length="3951831" type="audio/mpeg"/>
+      <itunes:duration>3:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>2</itunes:episode>
+      <itunes:season>1</itunes:season>
+    </item>
+
+    <item>
+      <title>Episode 3: Bird and Badger, Part 2: A Bird's Eye View </title>
+      <description>The second part of our story from last week as we discover who stole Badger's stone.</description>
+      <link>https://cozycatsradio.com</link>
+      <guid isPermaLink="false">cozy-cats-episode-3</guid>
+      <pubDate>Fri, 26 Dec 2025 20:40:00 GMT</pubDate>
+      <enclosure url="http://cozycatsradio.com/audio/cozy-cats-radio-ep3.mp3" length="7362479" type="audio/mpeg"/>
+      <itunes:duration>8:19</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>3</itunes:episode>
+      <itunes:season>1</itunes:season>
+    </item>
+
+    <item>
+      <title>Episode 4: Gecko and the Pet Shop </title>
+      <description>We meet Gecko and Indigo the parrot as we learn what it's like to live in a pet shop.</description>
+      <link>https://cozycatsradio.com</link>
+      <guid isPermaLink="false">cozy-cats-episode-4</guid>
+      <pubDate>Sun, 1 Mar 2026 19:00:00 GMT</pubDate>
+      <enclosure url="http://cozycatsradio.com/audio/cozy-cats-radio-ep4.mp3" length="6501718" type="audio/mpeg"/>
+      <itunes:duration>6:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>4</itunes:episode>
+      <itunes:season>1</itunes:season>
+    </item>
+
+        <item>
+      <title>Episode 5: Flowers Plays Football </title>
+      <description>What happens when baby Flowers witnesses a crime on TV? She ends up in a football game!</description>
+      <link>https://cozycatsradio.com</link>
+      <guid isPermaLink="false">cozy-cats-episode-5</guid>
+      <pubDate>Sun, 17 May 2026 21:00:00 GMT</pubDate>
+      <enclosure url="http://cozycatsradio.com/audio/cozy-cats-radio-ep5.mp3" length="8116192" type="audio/mpeg"/>
+      <itunes:duration>8:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>5</itunes:episode>
+      <itunes:season>1</itunes:season>
+    </item>
+    <!-- Add more episodes following the same structure -->
+
+  </channel>
+</rss>
